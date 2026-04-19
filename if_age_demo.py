@@ -1,0 +1,12 @@
+age = input("输入你的年龄")
+age = int(age)
+
+
+if age < 18:
+    print("未成年")
+elif age < 35:
+    print("青年")
+elif age <= 60:
+    print("中年")
+else:
+    print("老年")       
